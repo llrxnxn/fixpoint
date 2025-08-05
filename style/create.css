@@ -1,0 +1,101 @@
+/* ✅ Background Gradient */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ✅ Registration Box (Smaller Size) */
+.register-container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 320px;  /* Reduced width */
+    text-align: center;
+}
+
+/* ✅ Heading */
+h2 {
+    font-weight: bold;
+    color: #ff758c;
+    margin-bottom: 15px;  /* Less spacing */
+    font-size: 22px;  /* Slightly smaller */
+}
+
+/* ✅ Input Fields */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 12px;  /* Less spacing */
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* ✅ Upload Label */
+label {
+    font-weight: bold;
+    display: block;
+    margin: 8px 0 3px;
+    font-size: 14px;
+}
+
+/* ✅ Button */
+.btn-primary {
+    background-color: #ff758c;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #ff5a79;
+}
+
+/* ✅ Error Message */
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* ✅ Link */
+.text-center a {
+    text-decoration: none;
+    color: #ff758c;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.text-center a:hover {
+    text-decoration: underline;
+}
+
+/* ✅ Back Button */
+.back-btn-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #ff758c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background: #ff5a79;
+}

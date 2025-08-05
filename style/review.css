@@ -1,0 +1,74 @@
+ /* General Styles */
+ body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #333;
+}
+
+/* Feedback Container */
+.feedback-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: #ff758c;
+}
+
+/* Table Styles */
+.feedback-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.feedback-table th, .feedback-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.feedback-table th {
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    color: white;
+}
+
+/* Back Button */
+.back-btn-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ff7eb3;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background: #ff5277;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0px -4px 6px rgba(0, 0, 0, 0.1);
+}

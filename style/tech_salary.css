@@ -1,0 +1,88 @@
+/* ✅ General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #0052D4, #4364F7, #6FB1FC); /* Blue gradient */
+    color: #333;
+}
+
+/* ✅ Main Container */
+.container {
+    max-width: 800px; /* Make it smaller */
+    margin: 50px auto; /* Center it */
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* ✅ Heading */
+h2 {
+    font-weight: bold;
+    color: #004aad;
+}
+
+/* ✅ Dropdown Alignment */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    color: #333;
+}
+
+/* ✅ Table Styling */
+.table {
+    margin-top: 20px;
+}
+
+.table th {
+    background: #004aad;
+    color: white;
+}
+
+.table td {
+    font-size: 16px;
+}
+
+/* ✅ Back Button */
+.btn-secondary {
+    background: #004aad;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #003580;
+}
+
+/* ✅ Responsive Adjustments */
+@media (max-width: 768px) {
+    .container {
+        max-width: 90%;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .table th,
+    .table td {
+        font-size: 14px;
+    }
+}
+
+h2 {
+    font-weight: bold;
+    color: #004aad;
+    text-align: left; /* Align the header to the left */
+    margin-bottom: 20px; /* Add some space below the header */
+}

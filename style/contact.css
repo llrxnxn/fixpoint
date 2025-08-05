@@ -1,0 +1,89 @@
+/* ✅ General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #333;
+    text-align: center;
+}
+
+/* ✅ Container */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ✅ Main Content */
+.content {
+    max-width: 800px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* ✅ Contact Details */
+.contact-details p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.contact-details i {
+    color: #ff758c;
+    margin-right: 10px;
+}
+
+/* ✅ Form Styling */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    height: 150px;
+}
+
+.contact-form button {
+    background: #ff758c;
+    color: white;
+    font-size: 1rem;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border-radius: 5px;
+}
+
+.contact-form button:hover {
+    background: #ff5274;
+}
+
+/* ✅ Footer */
+.contact-footer {
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    color: white;
+    font-weight: bold;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+    .content {
+        width: 90%;
+    }
+}

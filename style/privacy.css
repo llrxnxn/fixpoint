@@ -1,0 +1,42 @@
+/* ✅ General Styles */
+html, body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #333;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ✅ Container */
+.container {
+    flex: 1;  /* Pushes footer down */
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ✅ Main Content */
+.content {
+    max-width: 800px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* ✅ Footer (Sticky at Bottom) */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    color: white;
+    font-weight: bold;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

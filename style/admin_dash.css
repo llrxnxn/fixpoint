@@ -1,0 +1,68 @@
+/* ✅ Global Styles */
+body {
+    background: linear-gradient(to right, #2c3e50, #34495e); /* Dark Blue Gradient */
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 20px;
+}
+
+/* ✅ Page Title */
+h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ✅ Dashboard Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-header {
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.card-body {
+    text-align: center;
+    font-size: 1rem;
+}
+
+.card p {
+    margin: 0;
+}
+
+/* ✅ Hover Effects */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* ✅ Card Colors */
+.bg-primary { background: #3498db !important; }  /* Blue */
+.bg-success { background: #27ae60 !important; }  /* Green */
+.bg-info { background: #17a2b8 !important; }     /* Light Blue */
+.bg-warning { background: #f39c12 !important; }  /* Orange */
+.bg-secondary { background: #7f8c8d !important; } /* Gray */
+.bg-danger { background: #e74c3c !important; }   /* Red */
+
+/* ✅ Links inside cards */
+a {
+    text-decoration: none;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+    .col-md-4 {
+        margin-bottom: 20px;
+    }
+}
